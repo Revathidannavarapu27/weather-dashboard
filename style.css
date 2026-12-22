@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>Weather Dashboard</h1>
+            <p>Check real-time weather around the world</p>
+        </header>
+
+        <form id="weatherForm" class="search-form">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+                aria-label="Enter city name"
+            >
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <p id="status" class="status" role="status">
+            Enter a city to check its weather.
+        </p>
+
+        <section id="weatherResult" class="weather-result" hidden>
+
+            <div class="current-weather">
+                <h2 id="cityName"></h2>
+                <p id="currentDate"></p>
+
+                <div class="temperature">
+                    <span id="weatherIcon"></span>
+                    <span id="temperature"></span>
+                </div>
+
+                <h3 id="weatherDescription"></h3>
+
+                <div class="weather-details">
+                    <p>Feels like: <span id="feelsLike"></span></p>
+                    <p>Humidity: <span id="humidity"></span></p>
+                    <p>Wind: <span id="wind"></span></p>
+                    <p>Precipitation: <span id="precipitation"></span></p>
+                </div>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Weather Forecast</h2>
+
+            <div id="forecast" class="forecast"></div>
+
+        </section>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
